@@ -1,0 +1,92 @@
+/* css styles */
+/* 全局背景和字体 */
+body {
+  background-color: #fff0f5;      /* 浅粉紫 */
+  font-family: 'Comic Sans MS', cursive, 'Segoe UI', sans-serif;
+  color: #5e3a4b;
+}
+
+/* 导航栏 */
+.navbar {
+  background-color: #ffb7c5 !important;  /* 粉红 */
+  border-radius: 30px;
+  margin-top: 15px;
+  box-shadow: 0 4px 8px rgba(255, 105, 180, 0.3);
+}
+.navbar-brand, .nav-link {
+  color: #ffffff !important;
+  font-weight: bold;
+}
+.nav-link:hover {
+  color: #ffd9e6 !important;
+  text-decoration: underline wavy #ff69b4 2px;
+}
+
+/* 标题 */
+h1, h2, h3 {
+  color: #d4628b;                  /* 珊瑚粉 */
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+h1 {
+  border-bottom: 3px dotted #ffb6c1;
+  padding-bottom: 10px;
+}
+
+/* 链接 */
+a {
+  color: #ff3399;
+  text-decoration: none;
+}
+a:hover {
+  color: #ff1493;
+  text-decoration: underline wavy;
+}
+
+/* 按钮（如果有） */
+.btn, .btn-primary {
+  background-color: #ffa5b9;
+  border-color: #ff7f9f;
+  border-radius: 50px;
+  box-shadow: 0 2px 5px rgba(255, 20, 147, 0.2);
+}
+.btn:hover {
+  background-color: #ff7f9f;
+  border-color: #ff3b6f;
+}
+
+/* 页脚 */
+.page-footer {
+  background-color: #ffd9e6;
+  border-radius: 50px 50px 0 0;
+  padding: 15px;
+  margin-top: 30px;
+  color: #a64d79;
+  font-size: 0.9rem;
+}
+
+/* 自定义图片圆形类 */
+.profile-img {
+  border-radius: 50%;
+  border: 6px solid #ffb7c5;
+  display: block;
+  margin: 20px auto;
+  box-shadow: 0 8px 15px rgba(255, 182, 193, 0.6);
+}
+
+/* 引用块 */
+blockquote {
+  background: #ffe4f0;
+  border-left: 10px solid #ffb6c1;
+  border-radius: 15px;
+  padding: 10px 20px;
+  font-style: italic;
+}
+
+/* 列表 */
+ul {
+  list-style-type: "🌸 ";
+}
+li {
+  margin: 8px 0;
+}
